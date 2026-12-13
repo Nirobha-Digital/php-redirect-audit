@@ -1,0 +1,3 @@
+# one absolute URL per line
+https://example.com/old-page/
+https://example.com/removed-page/
